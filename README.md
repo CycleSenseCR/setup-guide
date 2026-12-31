@@ -61,7 +61,11 @@ Change VIDEO_ID (both places) to the part after "youtu.be/" in your YouTube link
 [![Watch the Android setup video](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://youtu.be/VIDEO_ID)
 -->
 
-https://github.com/user-attachments/assets/a532222c-a770-4339-b139-8b646fc3c0ea
+
+
+https://github.com/user-attachments/assets/cf9d3db8-8936-452b-9187-77eda077729e
+
+
 
 
 
@@ -103,7 +107,11 @@ Change VIDEO_ID (both places) to the part after "youtu.be/" in your YouTube link
 -->
 
 
-https://github.com/user-attachments/assets/e71edde0-4e58-4e60-820c-dc924dd19a92
+
+
+https://github.com/user-attachments/assets/9a12d6c4-b829-486e-9327-2a58a9f12c65
+
+
 
 
 
